@@ -1,0 +1,1 @@
+API request received. Endpoint: /api/v1/users/profile. Method: GET. Response time: 234ms. Cache: HIT. User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X). Mobile device detected.

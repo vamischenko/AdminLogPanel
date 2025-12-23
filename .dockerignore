@@ -1,0 +1,10 @@
+.git
+.gitignore
+.env
+README.md
+QUICKSTART.md
+examples.sql
+*.md
+.vscode
+.idea
+worker/test

@@ -1,0 +1,1 @@
+Failed login attempt detected. Username: admin. Source: proxy server chain. Multiple authentication failures from this IP. Security alert triggered. Potential brute force attack.
